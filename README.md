@@ -5,8 +5,13 @@ Uma aplicação web moderna que utiliza Inteligência Artificial (Google Gemini 
 
 [English]
 A modern web application that uses Artificial Intelligence (Google Gemini 2.5 Flash) to automatically extract structured data from PDF quotes, invoices, and proposals.
-
-
+<br>
+<br>
+# APP LINK
+https://information-organizer-gemini.vercel.app/
+<br>
+<br>
+<br>
 ## 🚀 Sobre o Projeto
 
 O Organizador IA resolve o problema de digitar manualmente dados de PDFs complexos para planilhas. Basta fazer o upload de um arquivo PDF, e a IA identifica itens, produtos, modelos, quantidades e preços, gerando uma tabela pronta para análise ou exportação.

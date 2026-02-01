@@ -1,0 +1,5 @@
+{
+  "name": "IA Organizer Pro",
+  "description": "A high-performance standalone web app to extract data from PDF invoices and quotes using Google Gemini 2.5 Flash, replacing the legacy Apps Script version.",
+  "requestFramePermissions": []
+}
